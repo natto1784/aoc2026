@@ -28,3 +28,9 @@ executable day02
   import:         common
   hs-source-dirs: src
   main-is:        Day02.hs
+
+executable day03
+  import:         common
+  hs-source-dirs: src
+  main-is:        Day03.hs
+  build-depends:  containers
