@@ -30,3 +30,7 @@ executable day01
   hs-source-dirs: src
   main-is:        Day01.hs
 
+executable day02
+  import:         common
+  hs-source-dirs: src
+  main-is:        Day02.hs
