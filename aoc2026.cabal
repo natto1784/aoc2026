@@ -19,12 +19,6 @@ common common
     , base    >=4.14 && <5
     , parsec  >=3
 
-library libaoc
-  import:          common
-  exposed:         False
-  hs-source-dirs:  lib
-  exposed-modules: AoC
-
 executable day01
   import:         common
   hs-source-dirs: src
